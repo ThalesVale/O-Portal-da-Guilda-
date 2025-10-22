@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ficha de Inscrição - Sentinelas Arcanos</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=MedievalSharp&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Ficha de Inscrição</h1>
+            <p>Preencha seus dados para se juntar aos Sentinelas Arcanos</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <form id="form-inscricao" class="formulario">
+            <fieldset>
+                <legend>Dados do Aventureiro</legend>
+                
+                <div class="campo">
+                    <label for="nome">Nome de Guerra:</label>
+                    <input type="text" id="nome" name="nome" required autofocus placeholder="Ex: Aragorn, Gandalf">
+                </div>
+                
+                <div class="campo">
+                    <label for="email">Email (para corvo-correio):</label>
+                    <input type="email" id="email" name="email" required placeholder="seu@email.com">
+                </div>
+                
+                <div class="campo">
+                    <label for="senha">Senha Secreta:</label>
+                    <input type="password" id="senha" name="senha" required placeholder="Mínimo 8 caracteres">
+                </div>
+                
+                <div class="campo">
+                    <label for="nascimento">Data de Nascimento:</label>
+                    <input type="date" id="nascimento" name="nascimento">
+                </div>
+                
+                <div class="campo">
+                    <label for="telefone">Telefone (Sinalizador Mágico):</label>
+                    <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000">
+                </div>
+                
+                <div class="campo">
+                    <label for="horario">Horário Preferido para Missões:</label>
+                    <input type="time" id="horario" name="horario">
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Atributos</legend>
+                <div class="atributos">
+                    <div class="campo medidas">
+                        <label for="forca">Força (1-20):</label>
+                        <input type="number" id="forca" name="forca" min="1" max="20" step="1" value="10">
+                    </div>
+                    
+                    <div class="campo medidas">
+                        <label for="inteligencia">Inteligência (1-20):</label>
+                        <input type="number" id="inteligencia" name="inteligencia" min="1" max="20" step="1" value="10">
+                    </div>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Especialização</legend>
+                
+                <div class="campo">
+                    <label for="raca">Raça:</label>
+                    <select id="raca" name="raca" required>
+                        <option value="">Selecione sua linhagem...</option>
+                        <option value="humano">Humano</option>
+                        <option value="elfo">Elfo</option>
+                        <option value="anao">Anão</option>
+                        <option value="orc">Orc</option>
+                    </select>
+                </div>
+                
+                <div class="campo">
+                    <p>Classe Desejada:</p>
+                    <div class="opcao-linha">
+                        <input type="radio" id="guerreiro" name="classe" value="guerreiro">
+                        <label for="guerreiro">Guerreiro</label>
+                    </div>
+                    <div class="opcao-linha">
+                        <input type="radio" id="mago" name="classe" value="mago">
+                        <label for="mago">Mago</label>
+                    </div>
+                    <div class="opcao-linha">
+                        <input type="radio" id="arqueiro" name="classe" value="arqueiro">
+                        <label for="arqueiro">Arqueiro</label>
+                    </div>
+                    <div class="opcao-linha">
+                        <input type="radio" id="ladino" name="classe" value="ladino">
+                        <label for="ladino">Ladino</label>
+                    </div>
+                </div>
+                
+                <div class="campo">
+                    <p>Habilidades Conhecidas:</p>
+                    <div class="opcao-linha">
+                        <input type="checkbox" id="combate" name="habilidades" value="combate">
+                        <label for="combate">Combate com Espadas</label>
+                    </div>
+                    <div class="opcao-linha">
+                        <input type="checkbox" id="magia" name="habilidades" value="magia">
+                        <label for="magia">Magia Elemental</label>
+                    </div>
+                    <div class="opcao-linha">
+                        <input type="checkbox" id="alquimia" name="habilidades" value="alquimia">
+                        <label for="alquimia">Alquimia</label>
+                    </div>
+                    <div class="opcao-linha">
+                        <input type="checkbox" id="furtividade" name="habilidades" value="furtividade">
+                        <label for="furtividade">Furtividade</label>
+                    </div>
+                    <div class="opcao-linha">
+                        <input type="checkbox" id="arco" name="habilidades" value="arco">
+                        <label for="arco">Arco e Flecha</label>
+                    </div>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Histórico</legend>
+                
+                <div class="campo">
+                    <label for="retrato">Envie seu Retrato (Foto):</label>
+                    <input type="file" id="retrato" name="retrato">
+                </div>
+                
+                <div class="campo">
+                    <label for="historia">História do Personagem (Backstory):</label>
+                    <textarea id="historia" name="historia" rows="10" placeholder="Conte-nos sobre sua jornada até aqui..."></textarea>
+                </div>
+            </fieldset>
+
+            <div class="botoes">
+                <input type="submit" value="Enviar Ficha" id="enviar">
+                <input type="reset" value="Limpar Ficha">
+            </div>
+        </form>
+        
+        <div class="voltar-container">
+            <a href="index.html" class="btn-voltar">← Voltar à Sala das Classes</a>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Guilda dos Sentinelas Arcanos. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>
